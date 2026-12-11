@@ -197,4 +197,4 @@ ADF pipeline screenshots are included in the repository to document pipeline des
 - Add more advanced pipeline monitoring and recovery mechanisms.etc..
 ---
 
-**Note:** This is a portfolio and learning project demonstrating an end-to-end cloud data engineering architecture.
+ 
